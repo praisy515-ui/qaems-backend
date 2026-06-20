@@ -1,0 +1,438 @@
+{
+  "users": [
+    {
+      "id": "UID-ADMIN",
+      "email": "admin@glorysimon.com",
+      "name": "Admin User",
+      "role": "Admin",
+      "createdAt": "2026-06-19T10:00:00.000Z"
+    },
+    {
+      "id": "UID-DESIGNER",
+      "email": "designer@glorysimon.com",
+      "name": "Design Lead",
+      "role": "Interior Designer",
+      "createdAt": "2026-06-19T10:00:00.000Z"
+    }
+  ],
+  "clients": [
+    {
+      "id": "CLI-001",
+      "name": "David Harrison",
+      "email": "david.h@example.com",
+      "phone": "555-0199",
+      "address": "742 Evergreen Terrace",
+      "projectType": "Residential",
+      "location": "Brooklyn",
+      "status": "Proposal",
+      "createdAt": "2026-05-15T12:00:00.000Z"
+    },
+    {
+      "id": "CLI-002",
+      "name": "Sonia Martinez",
+      "email": "sonia.m@example.com",
+      "phone": "555-0144",
+      "address": "89 Broadway St",
+      "projectType": "Commercial",
+      "location": "Manhattan",
+      "status": "Proposal",
+      "createdAt": "2026-05-20T12:00:00.000Z"
+    },
+    {
+      "id": "CLI-003",
+      "name": "Marcus Vance",
+      "email": "marcus.v@example.com",
+      "phone": "555-0168",
+      "address": "32 Oakridge Ln",
+      "projectType": "Residential",
+      "location": "Queens",
+      "status": "Signed",
+      "createdAt": "2026-05-10T12:00:00.000Z"
+    },
+    {
+      "id": "CLI-004",
+      "name": "Emily Watson",
+      "email": "emily.w@example.com",
+      "phone": "555-0122",
+      "address": "512 Pinecrest Road",
+      "projectType": "Residential",
+      "location": "Staten Island",
+      "status": "Lead",
+      "createdAt": "2026-06-01T12:00:00.000Z"
+    },
+    {
+      "id": "CLI-005",
+      "name": "Robert Downey",
+      "email": "tony@starkcorp.com",
+      "phone": "555-0185",
+      "address": "10880 Malibu Point",
+      "projectType": "Commercial",
+      "location": "Upstate NY",
+      "status": "Audit",
+      "createdAt": "2026-06-10T12:00:00.000Z"
+    },
+    {
+      "id": "CLI-006",
+      "name": "Alice Miller",
+      "email": "alice@example.com",
+      "phone": "555-9088",
+      "address": "123 Maple Street",
+      "location": "123 Maple Street",
+      "projectType": "Residential",
+      "status": "Signed",
+      "createdAt": "2026-06-19T14:43:25.593Z"
+    }
+  ],
+  "siteVisits": [
+    {
+      "id": "SV-001",
+      "clientId": "CLI-001",
+      "clientName": "David Harrison",
+      "visitDate": "2026-06-21T10:30:00.000Z",
+      "time": "10:30 AM",
+      "address": "742 Evergreen Terrace, Brooklyn",
+      "location": "742 Evergreen Terrace, Brooklyn",
+      "assignedDesigner": "Sarah Jenkins",
+      "designer": "Sarah Jenkins",
+      "status": "Scheduled",
+      "notes": "Material catalog walk-through and final space scanning.",
+      "createdAt": "2026-06-19T10:00:00.000Z"
+    },
+    {
+      "id": "SV-002",
+      "clientId": "CLI-002",
+      "clientName": "Sonia Martinez",
+      "visitDate": "2026-06-23T14:00:00.000Z",
+      "time": "02:00 PM",
+      "address": "89 Broadway St, Manhattan",
+      "location": "89 Broadway St, Manhattan",
+      "assignedDesigner": "Alex Rivera",
+      "designer": "Alex Rivera",
+      "status": "Scheduled",
+      "notes": "Site measurement and initial floor plan alignment.",
+      "createdAt": "2026-06-19T11:00:00.000Z"
+    },
+    {
+      "id": "SV-003",
+      "clientId": "CLI-003",
+      "clientName": "Marcus Vance",
+      "visitDate": "2026-06-14T16:30:00.000Z",
+      "time": "04:30 PM",
+      "address": "32 Oakridge Ln, Queens",
+      "location": "32 Oakridge Ln, Queens",
+      "assignedDesigner": "Sarah Jenkins",
+      "designer": "Sarah Jenkins",
+      "status": "Completed",
+      "notes": "Initial consultation done. Quotation request generated.",
+      "createdAt": "2026-06-12T10:00:00.000Z"
+    },
+    {
+      "id": "SV-004",
+      "clientId": "CLI-005",
+      "clientName": "Robert Downey",
+      "visitDate": "2026-06-25T11:00:00.000Z",
+      "time": "11:00 AM",
+      "address": "10880 Malibu Point, Upstate NY",
+      "location": "10880 Malibu Point, Upstate NY",
+      "assignedDesigner": "Glory Simon",
+      "designer": "Glory Simon",
+      "status": "Scheduled",
+      "notes": "Elite client site inspection.",
+      "createdAt": "2026-06-19T12:00:00.000Z"
+    },
+    {
+      "id": "SV-005",
+      "clientId": "CLI-006",
+      "clientName": "Alice Miller",
+      "visitDate": "2026-06-22T09:00:00.000Z",
+      "time": "09:00 AM",
+      "address": "123 Maple Street",
+      "location": "123 Maple Street",
+      "assignedDesigner": "Sarah Jenkins",
+      "designer": "Sarah Jenkins",
+      "notes": "Initial bedroom layout measurement",
+      "status": "Scheduled",
+      "createdAt": "2026-06-19T14:43:25.633Z"
+    }
+  ],
+  "quotations": [
+    {
+      "id": "Q-2026-001",
+      "clientId": "CLI-001",
+      "clientName": "David Harrison",
+      "phone": "555-0199",
+      "email": "david.h@example.com",
+      "address": "742 Evergreen Terrace",
+      "projectType": "Residential",
+      "projectLocation": "Brooklyn",
+      "roomType": "Living Room",
+      "area": 450,
+      "numRooms": 1,
+      "scopeOfWork": "Complete redesign of living area including modular cabinetry, custom paint, false ceiling with cove lighting and brand new sectional seating arrangement.",
+      "materialLevel": "Premium",
+      "materialQuality": "Premium",
+      "furnitureItems": [
+        "Sofa",
+        "TV Unit"
+      ],
+      "furnitureOptions": {
+        "wardrobe": false,
+        "modularKitchen": false,
+        "tvUnit": true,
+        "falseCeiling": true,
+        "studyTable": false,
+        "storageUnits": true
+      },
+      "lightingType": "Smart Lighting",
+      "labourCost": 15000,
+      "tax": 18,
+      "taxPercentage": 18,
+      "discount": 5,
+      "discountPercentage": 5,
+      "subtotal": 112000,
+      "total": 126560,
+      "status": "Approved",
+      "statusHistory": [
+        {
+          "status": "Draft",
+          "timestamp": "2026-06-05T10:00:00.000Z"
+        },
+        {
+          "status": "Approved",
+          "timestamp": "2026-06-05T11:00:00.000Z"
+        }
+      ],
+      "costBreakdown": {
+        "materialCost": 81000,
+        "furnitureCost": 16000,
+        "lightingCost": 25000,
+        "labourCost": 15000,
+        "subtotal": 112000,
+        "taxAmount": 20160,
+        "discountAmount": 5600,
+        "grandTotal": 126560
+      },
+      "createdAt": "2026-06-05T10:00:00.000Z"
+    },
+    {
+      "id": "Q-2026-002",
+      "clientId": "CLI-002",
+      "clientName": "Sonia Martinez",
+      "phone": "555-0144",
+      "email": "sonia.m@example.com",
+      "address": "89 Broadway St",
+      "projectType": "Commercial",
+      "projectLocation": "Manhattan",
+      "roomType": "Office",
+      "area": 1200,
+      "numRooms": 3,
+      "scopeOfWork": "Interior design of 3 executive cabins and reception lounge.",
+      "materialLevel": "Standard",
+      "materialQuality": "Standard",
+      "furnitureItems": [
+        "Workstation"
+      ],
+      "furnitureOptions": {
+        "wardrobe": false,
+        "modularKitchen": false,
+        "tvUnit": false,
+        "falseCeiling": true,
+        "studyTable": true,
+        "storageUnits": true
+      },
+      "lightingType": "Decorative Lighting",
+      "labourCost": 25000,
+      "tax": 18,
+      "taxPercentage": 18,
+      "discount": 10,
+      "discountPercentage": 10,
+      "subtotal": 247000,
+      "total": 266760,
+      "status": "Pending",
+      "statusHistory": [
+        {
+          "status": "Draft",
+          "timestamp": "2026-06-12T10:00:00.000Z"
+        }
+      ],
+      "costBreakdown": {
+        "materialCost": 210000,
+        "furnitureCost": 15000,
+        "lightingCost": 12000,
+        "labourCost": 25000,
+        "subtotal": 247000,
+        "taxAmount": 44460,
+        "discountAmount": 24700,
+        "grandTotal": 266760
+      },
+      "createdAt": "2026-06-12T10:00:00.000Z"
+    },
+    {
+      "id": "Q-2026-003",
+      "clientId": "CLI-006",
+      "clientName": "Alice Miller",
+      "phone": "555-9088",
+      "email": "alice@example.com",
+      "address": "123 Maple Street",
+      "projectType": "Residential",
+      "projectLocation": "",
+      "roomType": "Bedroom",
+      "area": 350,
+      "numRooms": 1,
+      "scopeOfWork": "",
+      "materialLevel": "Premium",
+      "materialQuality": "Premium",
+      "furnitureItems": [
+        "Sofa",
+        "Workstation"
+      ],
+      "furnitureOptions": {},
+      "lightingType": "Basic",
+      "labourCost": 12,
+      "tax": 18,
+      "discount": 5,
+      "taxPercentage": null,
+      "discountPercentage": null,
+      "installationCharges": 0,
+      "otherCharges": 0,
+      "subtotal": 101700,
+      "total": 114921,
+      "costBreakdown": {
+        "materialCost": 52500,
+        "furnitureCost": 40000,
+        "lightingCost": 5000,
+        "labourCost": 4200,
+        "subtotal": 101700,
+        "taxAmount": 18306,
+        "discountAmount": 5085,
+        "tax": 18306,
+        "discount": 5085,
+        "grandTotal": 114921
+      },
+      "status": "Approved",
+      "statusHistory": [
+        {
+          "status": "Draft",
+          "timestamp": "2026-06-19T14:43:25.648Z"
+        },
+        {
+          "status": "Approved",
+          "timestamp": "2026-06-19T14:43:25.658Z"
+        }
+      ],
+      "notes": "",
+      "createdAt": "2026-06-19T14:43:25.648Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ACT-001",
+      "action": "Client Created",
+      "entityType": "Clients",
+      "entityId": "CLI-001",
+      "userId": "UID-ADMIN",
+      "userName": "Admin User",
+      "timestamp": "2026-06-19T12:00:00.000Z"
+    },
+    {
+      "id": "ACT-002",
+      "action": "Site Visit Scheduled",
+      "entityType": "SiteVisits",
+      "entityId": "SV-001",
+      "userId": "UID-ADMIN",
+      "userName": "Admin User",
+      "timestamp": "2026-06-19T12:30:00.000Z"
+    },
+    {
+      "id": "ACT-1781880205594",
+      "action": "Client Created",
+      "entityType": "Clients",
+      "entityId": "CLI-006",
+      "userId": "UID-ADMIN",
+      "userName": "Admin User",
+      "user": "Admin User",
+      "timestamp": "2026-06-19T14:43:25.594Z"
+    },
+    {
+      "id": "ACT-1781880205633",
+      "action": "Site Visit Scheduled",
+      "entityType": "SiteVisits",
+      "entityId": "SV-005",
+      "userId": "UID-ADMIN",
+      "userName": "Admin User",
+      "user": "Admin User",
+      "timestamp": "2026-06-19T14:43:25.633Z"
+    },
+    {
+      "id": "ACT-1781880205649",
+      "action": "Quotation Created",
+      "entityType": "Quotations",
+      "entityId": "Q-2026-003",
+      "userId": "UID-ADMIN",
+      "userName": "Admin User",
+      "user": "Admin User",
+      "timestamp": "2026-06-19T14:43:25.649Z"
+    },
+    {
+      "id": "ACT-1781880205658",
+      "action": "Quotation Approved",
+      "entityType": "Quotations",
+      "entityId": "Q-2026-003",
+      "userId": "UID-ADMIN",
+      "userName": "Admin User",
+      "user": "Admin User",
+      "timestamp": "2026-06-19T14:43:25.658Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NTF-001",
+      "title": "Quotation Q-2026-001 Approved",
+      "message": "Client David Harrison has approved the quotation for their Living Room redesign.",
+      "status": "Unread",
+      "createdAt": "2026-06-19T12:00:00.000Z"
+    },
+    {
+      "id": "NTF-002",
+      "title": "New Site Visit Scheduled",
+      "message": "A site visit for Robert Downey is scheduled on June 25th at 11:00 AM.",
+      "status": "Unread",
+      "createdAt": "2026-06-19T14:00:00.000Z"
+    },
+    {
+      "id": "NTF-003",
+      "title": "System Update",
+      "message": "QAEMS has been updated to version 2.5. Support for invoice generation and multi-user roles is live.",
+      "status": "Read",
+      "createdAt": "2026-06-18T10:00:00.000Z"
+    },
+    {
+      "id": "NTF-1781880205595",
+      "title": "Client Registered",
+      "message": "Client profile for Alice Miller initialized in CRM.",
+      "status": "Unread",
+      "createdAt": "2026-06-19T14:43:25.595Z"
+    },
+    {
+      "id": "NTF-1781880205634",
+      "title": "Site Visit Booked",
+      "message": "A new site visit has been scheduled for Alice Miller on 2026-06-22T09:00:00.000Z with designer Sarah Jenkins.",
+      "status": "Unread",
+      "createdAt": "2026-06-19T14:43:25.634Z"
+    },
+    {
+      "id": "NTF-1781880205649",
+      "title": "New Quotation Generated",
+      "message": "Quotation Q-2026-003 has been created for client Alice Miller.",
+      "status": "Unread",
+      "createdAt": "2026-06-19T14:43:25.649Z"
+    },
+    {
+      "id": "NTF-1781880205660",
+      "title": "Quotation Approved",
+      "message": "Quotation Q-2026-003 for client Alice Miller status shifted to Approved.",
+      "status": "Unread",
+      "createdAt": "2026-06-19T14:43:25.660Z"
+    }
+  ]
+}
